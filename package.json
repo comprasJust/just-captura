@@ -1,0 +1,45 @@
+{
+ "name": "just-captura-pedidos",
+ "version": "0.2.1",
+ "private": true,
+ "main": "src/main.js",
+ "scripts": {
+  "start": "electron .",
+  "dist": "electron-builder --win"
+ },
+ "dependencies": {
+  "playwright-core": "^1.58.0",
+  "exceljs": "^4.4.0",
+  "electron-updater": "^6.3.0"
+ },
+ "devDependencies": {
+  "electron": "^40.0.0",
+  "electron-builder": "^26.0.12"
+ },
+ "description": "Just Captura de Pedidos",
+ "author": "Uilian",
+ "build": {
+  "appId": "br.com.just.captura",
+  "productName": "Just Captura de Pedidos",
+  "files": [
+   "src/**/*",
+   "package.json"
+  ],
+  "win": {
+   "target": "nsis"
+  },
+  "nsis": {
+   "oneClick": false,
+   "allowToChangeInstallationDirectory": true,
+   "createDesktopShortcut": true,
+   "shortcutName": "Just Captura"
+  },
+  "publish": [
+   {
+    "provider": "github",
+    "owner": "comprasJust",
+    "repo": "just-captura"
+   }
+  ]
+ }
+}
